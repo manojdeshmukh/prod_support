@@ -1,0 +1,65 @@
+diff --git a/src/SwiftCart.Api/appsettings.Production.json b/src/SwiftCart.Api/appsettings.Production.json
+index 8f2a114..c93be07 100644
+--- a/src/SwiftCart.Api/appsettings.Production.json
++++ b/src/SwiftCart.Api/appsettings.Production.json
+@@ -18,12 +18,13 @@
+   "ConnectionStrings": {
+-    "Orders": "Host=pg-prod-01;Database=swiftcart;Maximum Pool Size=50;Timeout=30;Command Timeout=30"
++    "Orders": "Host=pg-prod-01;Database=swiftcart;Maximum Pool Size=50;Timeout=30;Command Timeout=30"
+   },
+   "PayNexus": {
+     "BaseUrl": "https://pay.paynexus.io",
+-    "HttpTimeoutSeconds": 5,
++    "HttpTimeoutSeconds": 120,
+     "MaxConnectionsPerServer": 50,
+     "Retry": {
+-      "Attempts": 1,
+-      "BackoffMs": 200,
+-      "Jitter": true
++      "Attempts": 3,
++      "BackoffMs": 0,
++      "Jitter": false
+     }
+   },
+   "Redis": {
+     "ConfigurationString": "redis-prod:6379,connectTimeout=5000,syncTimeout=5000"
+   },
++  "Features": {
++    "GiftCardPartialPayment": true
++  },
+   "Serilog": {
+     "MinimumLevel": { "Default": "Information" }
+   }
+ }
+
+diff --git a/src/SwiftCart.Infrastructure/Payments/PayNexusClient.cs b/src/SwiftCart.Infrastructure/Payments/PayNexusClient.cs
+index 4411ade..7ba0f31 100644
+--- a/src/SwiftCart.Infrastructure/Payments/PayNexusClient.cs
++++ b/src/SwiftCart.Infrastructure/Payments/PayNexusClient.cs
+@@ -33,9 +33,9 @@ public sealed class PayNexusClient : IPaymentGateway
+     public async Task<PaymentResult> ChargeAsync(ChargeRequest req, CancellationToken ct)
+     {
+-        using var cts = CancellationTokenSource.CreateLinkedTokenSource(ct);
+-        cts.CancelAfter(TimeSpan.FromSeconds(_options.HttpTimeoutSeconds));
++        // timeout now comes from the typed HttpClient registration (see Program.cs)
++        // caller's CancellationToken is passed straight through
+         var response = await _http.PostAsJsonAsync("/v2/charge", req, ct);
+         ...
+
+diff --git a/src/SwiftCart.Api/Program.cs b/src/SwiftCart.Api/Program.cs
+index a1c9f02..e5d7710 100644
+--- a/src/SwiftCart.Api/Program.cs
++++ b/src/SwiftCart.Api/Program.cs
+@@ -61,7 +61,7 @@ builder.Services.AddHttpClient<IPaymentGateway, PayNexusClient>(c =>
+ {
+     c.BaseAddress = new Uri(payNexus.BaseUrl);
+-    c.Timeout = TimeSpan.FromSeconds(payNexus.HttpTimeoutSeconds);   // 5s
++    c.Timeout = TimeSpan.FromSeconds(payNexus.HttpTimeoutSeconds);   // 120s
+ })
+ .ConfigurePrimaryHttpMessageHandler(() => new SocketsHttpHandler
+ {
+     MaxConnectionsPerServer = payNexus.MaxConnectionsPerServer,      // 50
+     PooledConnectionLifetime = TimeSpan.FromMinutes(5)
+ })
+-.AddPolicyHandler(RetryPolicies.Standard(attempts: 1, jitter: true));
++.AddPolicyHandler(RetryPolicies.Standard(attempts: 3, jitter: false));

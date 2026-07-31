@@ -1,0 +1,30 @@
+# Change log — production, 24 Jul 2026 (from the change-management system)
+
+TIME    SYSTEM              CHANGE                                              BY          TICKET
+─────────────────────────────────────────────────────────────────────────────────────────────────
+09:42   swiftcart-api       Release v4.2.0 (pipeline #4188)                     ci-bot      CHG-9911
+09:58   swiftcart-api       Release marked SUCCESSFUL after smoke + 15min soak  ci-bot      CHG-9911
+11:15   pg-prod-01          Routine vacuum analyze on orders table              dba-cron    —
+12:30   cdn                 Cache rule update: images TTL 1h -> 24h             m.pillai    CHG-9914
+13:55   swiftcart-web       Frontend bundle 2.19.4 promoted                     ci-bot      CHG-9915
+14:05   —                   (no change recorded)                                —           —
+14:31   swiftcart-api       Manual pod restart requested by L1                  sre-oncall  INC-2201
+14:38   swiftcart-api       Manual pod restart requested by L1 (2nd)            sre-oncall  INC-2201
+14:52   swiftcart-api       Scaled 4 -> 8 replicas                              sre-oncall  INC-2201
+15:05   redis-prod          FLUSHDB on db 0 (per runbook step 3)                sre-oncall  INC-2201
+─────────────────────────────────────────────────────────────────────────────────────────────────
+
+# Vendor status feed (PayNexus), same window
+
+14:05   pay.paynexus.io     p95 latency degradation begins, ap-south region
+15:14   pay.paynexus.io     Partner notification issued
+16:30   pay.paynexus.io     Estimated resolution (per notification)
+
+# What the on-call engineer had open in front of them at 15:00
+
+- Grafana: API Overview (error rate red, latency red)
+- Grafana: Postgres (connections 50/50, CPU 22%)  <- CPU is low, note that
+- kubectl logs of one pod, scrolling too fast to read
+- #incident-bridge with 60 messages
+- The runbook above
+- Three Slack DMs asking "any update?"

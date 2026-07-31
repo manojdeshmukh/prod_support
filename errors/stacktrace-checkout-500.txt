@@ -1,0 +1,50 @@
+════════════════════════════════════════════════════════════════════════════
+ SwiftCart.Api — unhandled exception
+ Correlation ID : 4b1e9ac7
+ Timestamp      : 2026-07-24 14:33:07.812 +05:30
+ Pod            : swiftcart-api-7d9f-lm2xk
+ Endpoint       : POST /api/checkout/confirm
+ Order          : ord_886312
+════════════════════════════════════════════════════════════════════════════
+
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+ ---> Npgsql.NpgsqlException (0x80004005): The connection pool has been exhausted, either raise
+      'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+   at Npgsql.ConnectorPool.RentAsync(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|45_0(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at SwiftCart.Infrastructure.Persistence.OrderRepository.MarkConfirmedAsync(String orderId, PaymentResult result, CancellationToken ct)
+        in /src/SwiftCart.Infrastructure/Persistence/OrderRepository.cs:line 214
+   at SwiftCart.Domain.Checkout.CheckoutService.ConfirmAsync(ConfirmRequest request, CancellationToken ct)
+        in /src/SwiftCart.Domain/Checkout/CheckoutService.cs:line 141
+   at SwiftCart.Api.Controllers.CheckoutController.Confirm(ConfirmRequest request, CancellationToken ct)
+        in /src/SwiftCart.Api/Controllers/CheckoutController.cs:line 88
+   at lambda_method412(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor+TaskOfActionResultExecutor.Execute(...)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(...)
+   at SwiftCart.Api.Middleware.RequestLoggingMiddleware.InvokeAsync(HttpContext context)
+        in /src/SwiftCart.Api/Middleware/RequestLoggingMiddleware.cs:line 46
+
+────────────────────────────────────────────────────────────────────────────
+ Preceding warnings on the same correlation ID
+────────────────────────────────────────────────────────────────────────────
+14:29:07.115 [INFO ] CheckoutController        [cid=4b1e9ac7] Confirm requested order=ord_886312
+14:29:07.124 [INFO ] PayNexusClient            [cid=4b1e9ac7] POST /v2/charge order=ord_886312 amount=INR 4310.00
+14:31:07.126 [ERROR] PayNexusClient            [cid=4b1e9ac7] PayNexus call timed out after 120000ms attempt=1/3
+14:31:07.140 [WARN ] RetryPolicy               [cid=4b1e9ac7] Retrying attempt=2/3 delay=0ms (no jitter configured)
+14:33:07.146 [WARN ] PooledHandler             [cid=4b1e9ac7] PayNexus connection pool: 50/50 in use, 11 queued, oldest lease 118s
+14:33:07.812 [ERROR] Npgsql.ConnectorPool      [cid=4b1e9ac7] The connection pool has been exhausted...
+
+────────────────────────────────────────────────────────────────────────────
+ Runtime snapshot at time of exception
+────────────────────────────────────────────────────────────────────────────
+ThreadPool.ThreadCount            : 58
+ThreadPool.PendingWorkItemCount   : 164
+ThreadPool.CompletedWorkItemCount : 2,914,882
+GC heap size                      : 1.61 GiB / 2.00 GiB limit
+Npgsql pool (orders)              : 50 / 50 busy, 0 idle
+HttpClient pool (paynexus)        : 50 / 50 leased, 11 waiting
+Open sockets to pay.paynexus.io   : 50 (ESTABLISHED), avg age 96s

@@ -1,0 +1,19 @@
+ticket_id,opened_at,channel,priority,customer_tier,subject,first_message,status,assigned_to
+SC-31200,2026-07-24 14:43,Email,P1,Gold,Payment failed but money debited,"I paid Rs 2,499 with HDFC card. App said Payment failed. But bank SMS says debited. Where is my order?",New,L1-Rahul
+SC-31201,2026-07-24 14:23,Email,P3,Silver,Checkout stuck on spinner,"Been on the confirm screen 4 minutes. Nothing happens. Chrome, Windows.",Open,L1-Priya
+SC-31202,2026-07-24 14:39,Chat,P1,Gold,Order not confirmed - amount deducted,"UPI debited 1,180. No order in My Orders. Please refund immediately.",Open,L1-Priya
+SC-31203,2026-07-24 14:32,Phone,P2,Bronze,Error 500 on placing order,Tried 3 times. Same error page each time. Screenshot attached.,Open,L1-Rahul
+SC-31204,2026-07-24 14:22,Email,P2,Gold,Double charge on same order,Two charges of Rs 899 for one order ord_884120. Retried once only.,New,
+SC-31205,2026-07-24 14:52,Chat,P2,Silver,App very slow since afternoon,"Everything is slow after 2pm. Browsing is fine, paying is not.",New,L1-Rahul
+SC-31206,2026-07-24 14:50,Email,P2,Bronze,Cannot complete purchase,Confirm button does nothing. Tried app and web.,Open,
+SC-31207,2026-07-24 14:24,Email,P2,Silver,"Money deducted, no confirmation email","Paid at 2:31pm, no email, no SMS, order missing.",Awaiting customer,L1-Rahul
+SC-31208,2026-07-24 14:36,Chat,P3,Gold,Payment page timeout,Page timed out after long wait. Card was charged.,Open,
+SC-31209,2026-07-24 14:27,Email,P2,Gold,Order shows Pending for 40 minutes,ord_886312 stuck at Pending. Payment cleared per bank.,Open,
+SC-31210,2026-07-24 14:19,Phone,P2,Platinum,Unable to checkout - urgent,Corporate bulk order of 40 units failing. Need this today.,Awaiting customer,
+SC-31211,2026-07-24 14:22,Email,P2,Silver,Refund status for failed payment,Failed payment yesterday still no refund. Ref PNX-77120.,New,
+SC-31212,2026-07-24 14:32,Chat,P3,Bronze,Getting logged out repeatedly,Site logs me out when I go to cart. Started this afternoon.,Open,L1-Priya
+SC-31213,2026-07-24 14:28,Email,P2,Bronze,Website not loading images,Product images broken on category page.,Open,L1-Priya
+SC-31214,2026-07-24 14:28,Chat,P2,Silver,Coupon MONSOON15 not applying,Discount not showing at checkout.,New,
+SC-31215,2026-07-24 14:26,Email,P3,Gold,Charged twice for order ord_885901,Both charges pending on statement.,Open,
+SC-31216,2026-07-24 14:27,Chat,P2,Bronze,Checkout error - please help,It says something went wrong. Nothing else.,New,
+SC-31217,2026-07-24 14:42,Email,P3,Gold,Payment successful but order cancelled,Order auto cancelled after 30 min. Money not returned.,New,

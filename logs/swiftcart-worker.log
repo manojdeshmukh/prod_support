@@ -1,0 +1,305 @@
+2026-07-24 13:30:16.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882386 lag=234ms
+2026-07-24 13:30:58.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881683 lag=289ms
+2026-07-24 13:31:14.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886297 lag=189ms
+2026-07-24 13:31:44.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881152 lag=126ms
+2026-07-24 13:31:52.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882476 lag=258ms
+2026-07-24 13:31:58.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880457 lag=163ms
+2026-07-24 13:33:17.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881186 lag=294ms
+2026-07-24 13:33:23.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883622 lag=43ms
+2026-07-24 13:33:55.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883003 lag=237ms
+2026-07-24 13:34:14.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883122 lag=54ms
+2026-07-24 13:34:17.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889246 lag=50ms
+2026-07-24 13:34:23.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881848 lag=137ms
+2026-07-24 13:34:26.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880994 lag=178ms
+2026-07-24 13:34:46.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883943 lag=66ms
+2026-07-24 13:34:56.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884406 lag=28ms
+2026-07-24 13:35:17.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889143 lag=180ms
+2026-07-24 13:35:52.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887104 lag=234ms
+2026-07-24 13:36:02.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884268 lag=62ms
+2026-07-24 13:36:23.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884422 lag=262ms
+2026-07-24 13:36:25.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885991 lag=49ms
+2026-07-24 13:36:25.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886525 lag=269ms
+2026-07-24 13:36:40.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888318 lag=251ms
+2026-07-24 13:36:58.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883716 lag=260ms
+2026-07-24 13:36:59.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880003 lag=97ms
+2026-07-24 13:37:04.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887889 lag=225ms
+2026-07-24 13:37:09.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881377 lag=155ms
+2026-07-24 13:37:30.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885571 lag=46ms
+2026-07-24 13:37:59.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888088 lag=50ms
+2026-07-24 13:38:02.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889353 lag=177ms
+2026-07-24 13:38:03.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888387 lag=234ms
+2026-07-24 13:38:11.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886365 lag=122ms
+2026-07-24 13:38:18.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886428 lag=246ms
+2026-07-24 13:38:18.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887434 lag=25ms
+2026-07-24 13:38:34.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888445 lag=47ms
+2026-07-24 13:38:56.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880997 lag=201ms
+2026-07-24 13:39:20.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887053 lag=162ms
+2026-07-24 13:39:22.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887663 lag=132ms
+2026-07-24 13:39:30.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887107 lag=119ms
+2026-07-24 13:39:50.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881674 lag=195ms
+2026-07-24 13:39:58.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889762 lag=262ms
+2026-07-24 13:40:13.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882823 lag=92ms
+2026-07-24 13:40:50.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882785 lag=85ms
+2026-07-24 13:41:01.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884290 lag=45ms
+2026-07-24 13:41:06.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883665 lag=102ms
+2026-07-24 13:41:15.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885604 lag=97ms
+2026-07-24 13:42:01.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882478 lag=138ms
+2026-07-24 13:42:21.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883305 lag=179ms
+2026-07-24 13:42:26.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884304 lag=164ms
+2026-07-24 13:42:30.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889970 lag=22ms
+2026-07-24 13:43:03.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884537 lag=41ms
+2026-07-24 13:43:25.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885533 lag=124ms
+2026-07-24 13:44:03.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888133 lag=292ms
+2026-07-24 13:44:15.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887219 lag=103ms
+2026-07-24 13:44:24.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880458 lag=148ms
+2026-07-24 13:44:31.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884799 lag=276ms
+2026-07-24 13:44:53.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884709 lag=86ms
+2026-07-24 13:45:10.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881091 lag=155ms
+2026-07-24 13:45:13.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883197 lag=142ms
+2026-07-24 13:45:45.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882472 lag=62ms
+2026-07-24 13:45:55.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880197 lag=268ms
+2026-07-24 13:46:25.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889608 lag=186ms
+2026-07-24 13:46:39.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881341 lag=173ms
+2026-07-24 13:46:54.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886519 lag=220ms
+2026-07-24 13:47:39.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886651 lag=96ms
+2026-07-24 13:47:42.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888918 lag=234ms
+2026-07-24 13:48:04.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887841 lag=102ms
+2026-07-24 13:48:17.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882117 lag=42ms
+2026-07-24 13:48:27.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882122 lag=236ms
+2026-07-24 13:48:33.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880648 lag=112ms
+2026-07-24 13:50:20.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881491 lag=153ms
+2026-07-24 13:50:27.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884070 lag=112ms
+2026-07-24 13:50:40.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882004 lag=99ms
+2026-07-24 13:51:34.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881188 lag=143ms
+2026-07-24 13:52:06.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882471 lag=222ms
+2026-07-24 13:52:15.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888492 lag=291ms
+2026-07-24 13:52:19.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881465 lag=162ms
+2026-07-24 13:52:41.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881421 lag=222ms
+2026-07-24 13:53:09.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886902 lag=120ms
+2026-07-24 13:53:09.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889061 lag=233ms
+2026-07-24 13:53:13.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885737 lag=274ms
+2026-07-24 13:53:30.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887327 lag=198ms
+2026-07-24 13:53:42.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889867 lag=206ms
+2026-07-24 13:53:55.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882554 lag=300ms
+2026-07-24 13:54:16.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883650 lag=292ms
+2026-07-24 13:54:20.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885218 lag=67ms
+2026-07-24 13:54:53.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881319 lag=132ms
+2026-07-24 13:54:58.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880319 lag=193ms
+2026-07-24 13:54:59.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882342 lag=149ms
+2026-07-24 13:55:25.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881596 lag=300ms
+2026-07-24 13:55:41.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882433 lag=149ms
+2026-07-24 13:56:20.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885685 lag=31ms
+2026-07-24 13:57:10.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886536 lag=221ms
+2026-07-24 13:57:21.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883714 lag=122ms
+2026-07-24 13:58:21.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885878 lag=214ms
+2026-07-24 13:58:36.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882363 lag=296ms
+2026-07-24 13:58:42.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888219 lag=86ms
+2026-07-24 13:59:11.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885146 lag=258ms
+2026-07-24 13:59:14.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881198 lag=128ms
+2026-07-24 13:59:27.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888447 lag=226ms
+2026-07-24 14:00:15.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885334 lag=278ms
+2026-07-24 14:00:33.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882246 lag=233ms
+2026-07-24 14:00:38.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884717 lag=57ms
+2026-07-24 14:00:39.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886580 lag=162ms
+2026-07-24 14:00:52.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888325 lag=293ms
+2026-07-24 14:01:10.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889163 lag=220ms
+2026-07-24 14:01:16.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889557 lag=284ms
+2026-07-24 14:01:31.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885823 lag=106ms
+2026-07-24 14:01:37.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886576 lag=63ms
+2026-07-24 14:02:14.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884246 lag=119ms
+2026-07-24 14:02:19.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881971 lag=51ms
+2026-07-24 14:02:22.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882012 lag=79ms
+2026-07-24 14:02:38.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882924 lag=242ms
+2026-07-24 14:02:38.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888319 lag=146ms
+2026-07-24 14:02:43.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885636 lag=63ms
+2026-07-24 14:02:56.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889998 lag=20ms
+2026-07-24 14:03:01.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885109 lag=63ms
+2026-07-24 14:03:19.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887634 lag=265ms
+2026-07-24 14:03:22.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886909 lag=40ms
+2026-07-24 14:03:53.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881320 lag=105ms
+2026-07-24 14:04:38.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883517 lag=39ms
+2026-07-24 14:04:51.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880306 lag=245ms
+2026-07-24 14:04:57.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883267 lag=161ms
+2026-07-24 14:05:14.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880378 lag=125ms
+2026-07-24 14:05:19.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884840 lag=282ms
+2026-07-24 14:05:20.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888073 lag=202ms
+2026-07-24 14:05:23.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886008 lag=105ms
+2026-07-24 14:05:43.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_884253 lag=123ms
+2026-07-24 14:05:51.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888111 lag=195ms
+2026-07-24 14:05:58.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_883906 lag=76ms
+2026-07-24 14:06:03.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_885926 lag=95ms
+2026-07-24 14:06:18.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882487 lag=288ms
+2026-07-24 14:06:29.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886049 lag=183ms
+2026-07-24 14:06:37.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881662 lag=206ms
+2026-07-24 14:06:37.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888434 lag=273ms
+2026-07-24 14:06:58.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_888236 lag=188ms
+2026-07-24 14:07:04.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880443 lag=290ms
+2026-07-24 14:07:25.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882146 lag=30ms
+2026-07-24 14:07:37.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_886955 lag=50ms
+2026-07-24 14:07:49.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887514 lag=245ms
+2026-07-24 14:07:55.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887905 lag=74ms
+2026-07-24 14:08:00.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882181 lag=168ms
+2026-07-24 14:08:14.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882961 lag=72ms
+2026-07-24 14:08:14.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880930 lag=147ms
+2026-07-24 14:08:20.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_880456 lag=52ms
+2026-07-24 14:08:36.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_882028 lag=134ms
+2026-07-24 14:09:27.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887301 lag=165ms
+2026-07-24 14:09:35.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887474 lag=55ms
+2026-07-24 14:09:42.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_889358 lag=116ms
+2026-07-24 14:09:47.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_881013 lag=223ms
+2026-07-24 14:09:58.000 [INFO ] SwiftCart.Worker.OrderFulfilment Dequeued order-confirmed ord_887424 lag=205ms
+2026-07-24 14:12:01.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3402 (threshold 200)
+2026-07-24 14:12:04.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2961 (threshold 200)
+2026-07-24 14:12:05.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1482 (threshold 200)
+2026-07-24 14:12:29.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3667 (threshold 200)
+2026-07-24 14:13:16.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 551 (threshold 200)
+2026-07-24 14:13:40.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2576 (threshold 200)
+2026-07-24 14:13:52.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3211 (threshold 200)
+2026-07-24 14:14:08.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3009 (threshold 200)
+2026-07-24 14:14:25.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 492 (threshold 200)
+2026-07-24 14:14:57.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_884748 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:15:05.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3124 (threshold 200)
+2026-07-24 14:15:08.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_880528 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:15:31.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1500 (threshold 200)
+2026-07-24 14:15:53.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 931 (threshold 200)
+2026-07-24 14:16:47.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2460 (threshold 200)
+2026-07-24 14:16:47.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3417 (threshold 200)
+2026-07-24 14:16:54.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1487 (threshold 200)
+2026-07-24 14:17:09.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2036 (threshold 200)
+2026-07-24 14:17:09.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3461 (threshold 200)
+2026-07-24 14:17:42.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2554 (threshold 200)
+2026-07-24 14:17:59.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_886731 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:18:23.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_887013 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:18:44.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1291 (threshold 200)
+2026-07-24 14:19:20.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_883917 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:19:45.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1895 (threshold 200)
+2026-07-24 14:19:57.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2649 (threshold 200)
+2026-07-24 14:20:00.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2375 (threshold 200)
+2026-07-24 14:20:14.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_882529 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:20:25.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1823 (threshold 200)
+2026-07-24 14:20:38.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3759 (threshold 200)
+2026-07-24 14:21:00.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:21:02.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3778 (threshold 200)
+2026-07-24 14:21:21.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1440 (threshold 200)
+2026-07-24 14:21:26.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1808 (threshold 200)
+2026-07-24 14:21:41.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:21:42.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 4056 (threshold 200)
+2026-07-24 14:21:59.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_883207 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:22:00.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2413 (threshold 200)
+2026-07-24 14:22:10.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_887736 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:22:19.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:23:00.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1773 (threshold 200)
+2026-07-24 14:23:06.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:23:10.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1501 (threshold 200)
+2026-07-24 14:24:04.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2856 (threshold 200)
+2026-07-24 14:24:04.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_883405 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:24:15.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2467 (threshold 200)
+2026-07-24 14:24:19.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 751 (threshold 200)
+2026-07-24 14:24:33.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:24:40.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:24:53.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 4012 (threshold 200)
+2026-07-24 14:25:04.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2781 (threshold 200)
+2026-07-24 14:25:14.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1803 (threshold 200)
+2026-07-24 14:25:14.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3430 (threshold 200)
+2026-07-24 14:25:18.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2225 (threshold 200)
+2026-07-24 14:25:21.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_889107 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:26:05.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2798 (threshold 200)
+2026-07-24 14:26:05.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 527 (threshold 200)
+2026-07-24 14:26:15.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_881486 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:26:24.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:26:31.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 4077 (threshold 200)
+2026-07-24 14:26:56.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_880329 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:27:05.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_884440 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:27:24.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_884427 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:27:31.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1480 (threshold 200)
+2026-07-24 14:27:36.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:27:46.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3498 (threshold 200)
+2026-07-24 14:27:46.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_881320 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:28:27.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1068 (threshold 200)
+2026-07-24 14:28:33.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:29:17.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_887147 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:29:22.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3691 (threshold 200)
+2026-07-24 14:29:24.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_886549 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:29:32.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3087 (threshold 200)
+2026-07-24 14:30:02.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2281 (threshold 200)
+2026-07-24 14:30:23.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_881064 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:30:38.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1392 (threshold 200)
+2026-07-24 14:30:49.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 591 (threshold 200)
+2026-07-24 14:31:06.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_880845 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:31:13.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1860 (threshold 200)
+2026-07-24 14:31:19.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2979 (threshold 200)
+2026-07-24 14:31:33.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3510 (threshold 200)
+2026-07-24 14:31:39.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2725 (threshold 200)
+2026-07-24 14:31:54.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_880790 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:32:15.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 541 (threshold 200)
+2026-07-24 14:32:31.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_880802 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:32:40.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_882439 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:33:00.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1729 (threshold 200)
+2026-07-24 14:33:16.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_884262 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:33:30.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_889131 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:33:53.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2031 (threshold 200)
+2026-07-24 14:34:05.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:34:12.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_886116 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:35:06.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1942 (threshold 200)
+2026-07-24 14:35:21.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2640 (threshold 200)
+2026-07-24 14:35:48.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_881016 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:36:04.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2362 (threshold 200)
+2026-07-24 14:36:05.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2344 (threshold 200)
+2026-07-24 14:36:13.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 4154 (threshold 200)
+2026-07-24 14:36:20.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 895 (threshold 200)
+2026-07-24 14:36:37.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:36:48.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1735 (threshold 200)
+2026-07-24 14:36:55.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2472 (threshold 200)
+2026-07-24 14:37:08.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_888247 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:37:16.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_889332 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:37:32.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1660 (threshold 200)
+2026-07-24 14:37:49.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:39:07.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_882741 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:39:24.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_889653 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:39:41.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_883910 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:39:42.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2427 (threshold 200)
+2026-07-24 14:39:58.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_889079 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:39:59.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_888648 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:40:00.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1478 (threshold 200)
+2026-07-24 14:40:06.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3096 (threshold 200)
+2026-07-24 14:40:21.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_884616 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:40:24.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_886781 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:40:25.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1636 (threshold 200)
+2026-07-24 14:40:27.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:40:35.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 607 (threshold 200)
+2026-07-24 14:40:54.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:41:04.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3758 (threshold 200)
+2026-07-24 14:41:06.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:41:29.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3542 (threshold 200)
+2026-07-24 14:41:31.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3863 (threshold 200)
+2026-07-24 14:41:45.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_887754 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:41:56.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_880475 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:42:01.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1586 (threshold 200)
+2026-07-24 14:42:16.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3714 (threshold 200)
+2026-07-24 14:42:19.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:42:27.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_882287 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:42:27.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_885112 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:42:39.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_882270 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:42:48.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:42:58.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_885453 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:43:09.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1563 (threshold 200)
+2026-07-24 14:43:18.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3303 (threshold 200)
+2026-07-24 14:43:25.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 501 (threshold 200)
+2026-07-24 14:43:28.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_884070 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:43:44.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:44:08.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 4126 (threshold 200)
+2026-07-24 14:44:17.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 4032 (threshold 200)
+2026-07-24 14:44:28.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1500 (threshold 200)
+2026-07-24 14:44:30.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1406 (threshold 200)
+2026-07-24 14:44:35.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1176 (threshold 200)
+2026-07-24 14:44:40.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2158 (threshold 200)
+2026-07-24 14:44:43.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1128 (threshold 200)
+2026-07-24 14:44:57.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:45:00.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_881198 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:45:08.000 [ERROR] Npgsql.ConnectorPool The connection pool has been exhausted, either raise 'Max Pool Size' (currently 50) or time out sooner. Timeout=30s.
+2026-07-24 14:45:16.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 1872 (threshold 200)
+2026-07-24 14:45:17.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_889409 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:45:18.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2303 (threshold 200)
+2026-07-24 14:45:35.000 [ERROR] SwiftCart.Worker.PaymentReconciler Reconciliation mismatch: order ord_883604 has PayNexus charge CAPTURED but local status PENDING
+2026-07-24 14:45:48.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 2465 (threshold 200)
+2026-07-24 14:45:54.000 [WARN ] SwiftCart.Worker.OrderFulfilment Queue depth order-confirmed = 3474 (threshold 200)

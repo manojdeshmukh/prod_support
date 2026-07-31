@@ -1,0 +1,31 @@
+════════════════════════════════════════════════════════════════════════════
+ SwiftCart.Worker — recurring exception (47 occurrences 14:14–14:52)
+ Job            : PaymentReconciler
+ Pod            : swiftcart-worker-5c88-q4tnp
+════════════════════════════════════════════════════════════════════════════
+
+SwiftCart.Payments.ReconciliationMismatchException: PayNexus reports charge state CAPTURED for
+reference PNX-2026-0724-118432 but local order ord_886312 is in state PENDING. Refusing to
+auto-resolve: OrderStateMachine has no transition PENDING -> CONFIRMED without a ConfirmToken.
+   at SwiftCart.Payments.PaymentReconciler.ResolveAsync(ChargeRecord remote, Order local, CancellationToken ct)
+        in /src/SwiftCart.Worker/Payments/PaymentReconciler.cs:line 96
+   at SwiftCart.Payments.PaymentReconciler.RunBatchAsync(CancellationToken ct)
+        in /src/SwiftCart.Worker/Payments/PaymentReconciler.cs:line 51
+   at SwiftCart.Worker.Scheduling.JobHost.ExecuteAsync(CancellationToken stoppingToken)
+        in /src/SwiftCart.Worker/Scheduling/JobHost.cs:line 73
+
+────────────────────────────────────────────────────────────────────────────
+ Affected orders (sample)
+────────────────────────────────────────────────────────────────────────────
+ord_886312  INR 4,310.00  PNX-2026-0724-118432  CAPTURED / PENDING
+ord_884120  INR   899.00  PNX-2026-0724-118455  CAPTURED / PENDING   ** two captures **
+ord_884120  INR   899.00  PNX-2026-0724-118501  CAPTURED / PENDING   ** two captures **
+ord_885901  INR 1,180.00  PNX-2026-0724-118512  CAPTURED / PENDING   ** two captures **
+ord_885901  INR 1,180.00  PNX-2026-0724-118577  CAPTURED / PENDING   ** two captures **
+ord_887044  INR 2,499.00  PNX-2026-0724-118603  CAPTURED / PENDING
+ord_889210  INR   649.00  PNX-2026-0724-118640  CAPTURED / PENDING
+... 40 more
+
+Note from the job's own summary line:
+14:52:00 [WARN ] PaymentReconciler  Batch complete. 47 mismatches, 12 of which are duplicate
+                                    captures for the same order_id within 240s of each other.
